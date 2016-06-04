@@ -15,7 +15,7 @@ The purpose of this part is to allow for selection of subsets of genomes in orde
 This area is devoted to the main visualisation. Depending on the state of the visualisation, one of three different visualisations will be present here, either the default circular view, a stacked bar-chart view or a treemap view. [Read more...](https://github.com/thomasp85/PanViz/wiki/Pangenome-Visualisation)
 
 #### 3. Gene group overview and selection
-This part shows a table with all currently selected gene groups along with their classification within the current pangenome. On top a selection of icons specify different means of changing or refining the current selection.
+This part shows a table with all currently selected gene groups along with their classification within the current pangenome. On top a selection of icons specify different means of changing or refining the current selection. [Read more...](https://github.com/thomasp85/PanViz/wiki/Gene-Group-Selection)
 
 #### 4. Legends and lookup information
-In the last area different information related to the pangenome, as well as the parts currently below the mouse point, is presented.
+In the last area different information related to the pangenome, as well as the parts currently below the mouse point, is presented. [Read more...](https://github.com/thomasp85/PanViz/wiki/Information-Look-Up)
