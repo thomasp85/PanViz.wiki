@@ -9,3 +9,7 @@ The scatterplot shows the presence/absence matrix by reducing the number of dime
 ![Dendrogram](https://dl.dropboxusercontent.com/u/2323585/panviz/dendrogram.png)
 
 The dendrogram 
+
+### Selecting Pangenome Subsets
+
+### Selecting Genomes
