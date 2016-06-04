@@ -11,7 +11,7 @@ The purpose of the visualisation is to allow researchers to investigate how gene
 #### 1. Pangenome and genome selection
 The purpose of this part is to allow for selection of subsets of genomes in order to define new pangenomes, as well as selecting single genomes to compare to the current pangenome. [Read more...](https://github.com/thomasp85/PanViz/wiki/Pangenome-Navigation)
 
-#### 2. Pangenome overview
+#### 2. Pangenome visualisation
 This area is devoted to the main visualisation. Depending on the state of the visualisation, one of three different visualisations will be present here, either the default circular view, a stacked bar-chart view or a treemap view.
 
 #### 3. Gene group overview and selection
