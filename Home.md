@@ -1,6 +1,8 @@
 ## PanViz Tutorial
 These pages describe how to interpret and navigate PanViz visualisations. For guidance on how to create new PanViz visualisations readers are directed towards the [PanVizGenerator](https://github.com/thomasp85/PanVizGenerator) package and its accompanying vignette. PanVizGenerator is part of [Bioconductor](https://www.bioconductor.org/packages/PanVizGenerator/).
 
+This wiki is accessed when clicking on the question mark in the lower right corner of a PanViz visualisation. For the readers that have arrived here by other means, and do not have a PanViz visualisation at hand, one can be accessed at this repository's [webpage](http://thomasp85.github.io/PanViz) (For those on a cellular connection it should be noted that the webpage downloads ~20Mb of data).
+
 ### Overview
 PanViz is an interactive HTML-based visualisation of the structure of functionally annotated [pangenomes](https://en.wikipedia.org/wiki/Pan-genome), written using [d3.js](https://d3js.org). The visualisation is not tied to any particular gene clustering tool, though [FindMyFriends](https://github.com/thomasp85/FindMyFriends) is particularly well integrated, as it is written by the same person.
 
